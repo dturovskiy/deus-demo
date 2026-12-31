@@ -25,10 +25,11 @@ jobs:
           assert hashlib.sha256(json.dumps(d,sort_keys=True,separators=(',',':')).encode()).hexdigest()=='629b4d8f07a39126d192909bc7e7d6cda81c46712b004a68963c789757371387'
           print('Accepted 32-file manifest verified')
           PY
-      - uses: actions/upload-pages-artifact@v4
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: dist
           retention-days: 1
+          include-hidden-files: true
   deploy:
     needs: verify
     runs-on: ubuntu-latest
