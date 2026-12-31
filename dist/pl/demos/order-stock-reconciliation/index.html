@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="pl" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'; object-src 'none'">
+<title>Uzgadnianie zamówień i zapasów · DEUS Demo</title>
+<meta name="description" content="Sprawdź, które zamówienia można wysłać, którym brakuje towaru i które wymagają korekty. Wypróbuj przykład lub użyj dwóch plików CSV.">
+<link rel="canonical" href="https://dturovskiy.github.io/deus-demo/pl/demos/order-stock-reconciliation/">
+<link rel="alternate" hreflang="en" href="https://dturovskiy.github.io/deus-demo/demos/order-stock-reconciliation/">
+<link rel="alternate" hreflang="uk" href="https://dturovskiy.github.io/deus-demo/uk/demos/order-stock-reconciliation/">
+<link rel="alternate" hreflang="de" href="https://dturovskiy.github.io/deus-demo/de/demos/order-stock-reconciliation/">
+<link rel="alternate" hreflang="pl" href="https://dturovskiy.github.io/deus-demo/pl/demos/order-stock-reconciliation/">
+<link rel="alternate" hreflang="fr" href="https://dturovskiy.github.io/deus-demo/fr/demos/order-stock-reconciliation/">
+<link rel="alternate" hreflang="x-default" href="https://dturovskiy.github.io/deus-demo/demos/order-stock-reconciliation/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DEUS Demo">
+<meta property="og:title" content="Uzgadnianie zamówień i zapasów · DEUS Demo">
+<meta property="og:description" content="Sprawdź, które zamówienia można wysłać, którym brakuje towaru i które wymagają korekty. Wypróbuj przykład lub użyj dwóch plików CSV.">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:locale:alternate" content="en_IE">
+<meta property="og:locale:alternate" content="uk_UA">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:url" content="https://dturovskiy.github.io/deus-demo/pl/demos/order-stock-reconciliation/">
+<meta property="og:image" content="https://dturovskiy.github.io/deus-demo/assets/og/catalog-2f8e21f291e9823a.png">
+<meta property="og:image:secure_url" content="https://dturovskiy.github.io/deus-demo/assets/og/catalog-2f8e21f291e9823a.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Uzgadnianie zamówień i zapasów">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Uzgadnianie zamówień i zapasów · DEUS Demo">
+<meta name="twitter:description" content="Sprawdź, które zamówienia można wysłać, którym brakuje towaru i które wymagają korekty. Wypróbuj przykład lub użyj dwóch plików CSV.">
+<meta name="twitter:image" content="https://dturovskiy.github.io/deus-demo/assets/og/catalog-2f8e21f291e9823a.png">
+<meta name="twitter:image:alt" content="Uzgadnianie zamówień i zapasów">
+<link rel="icon" href="../../../assets/brand/favicon.svg" type="image/svg+xml">
+<script src="../../../assets/js/preferences-init.js"></script>
+<link rel="stylesheet" href="../../../assets/css/tokens.css">
+<link rel="stylesheet" href="../../../assets/css/shared.css">
+<link rel="stylesheet" href="../../../assets/demos/order-stock-reconciliation/demo.css">
+<script defer src="../../../assets/js/preferences.js"></script>
+<script defer src="../../../assets/config/reconciliation-pl.js"></script>
+<script defer src="../../../assets/demos/order-stock-reconciliation/reconciliation.js"></script>
+<script defer src="../../../assets/demos/order-stock-reconciliation/limits.js"></script>
+<script defer src="../../../assets/demos/order-stock-reconciliation/ui.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Przejdź do treści</a>
+<header class="header">
+ <a class="brand" href="../../" aria-label="DEUS Demo — Demonstracje"><img src="../../../assets/brand/logo.svg" alt="" width="44" height="44"><span class="brand-copy"><strong>DEUS Demo</strong><span>DEUS Apps Studio</span></span></a>
+ <div class="header-right">
+  <nav class="header-nav" aria-label="Nawigacja"><a href="../../">Demonstracje</a><a href="https://dturovskiy.github.io/deusapps.store/">Strona studia <span aria-hidden="true">↗</span></a></nav>
+  <div class="controls">
+   <button id="theme" type="button" class="icon-control" aria-label="Włącz ciemny motyw" aria-pressed="false" data-dark-label="Włącz ciemny motyw" data-light-label="Włącz jasny motyw"><img class="moon" src="../../../assets/brand/deusapps-moon.png" alt=""><img class="sun" src="../../../assets/brand/deusapps-sun.png" alt=""></button>
+   <details id="languages" class="languages"><summary class="icon-control lang" aria-label="Język — Polski"><img src="../../../assets/brand/deusapps-world.png" alt="">PL</summary><nav class="language-list" aria-label="Język"><a href="../../../demos/order-stock-reconciliation/" hreflang="en" lang="en">English</a><a href="../../../uk/demos/order-stock-reconciliation/" hreflang="uk" lang="uk">Українська</a><a href="../../../de/demos/order-stock-reconciliation/" hreflang="de" lang="de">Deutsch</a><a href="./" hreflang="pl" lang="pl" aria-current="page">Polski<span class="current-tick" aria-hidden="true">✓</span></a><a href="../../../fr/demos/order-stock-reconciliation/" hreflang="fr" lang="fr">Français</a><p>Zmiana języka resetuje przykład.</p></nav></details>
+  </div>
+ </div>
+</header>
+<main id="main" class="frame" tabindex="-1">
+<a class="back" href="../../">← Demonstracje</a>
+<section class="intro rec-intro"><h1>Uzgadnianie zamówień i zapasów</h1><p class="lead">Sprawdź, które zamówienia można wysłać, którym brakuje towaru i które wymagają korekty. Wypróbuj przykład lub użyj dwóch plików CSV.</p></section>
+<section class="rec-panel" aria-labelledby="input-title">
+  <div class="rec-heading"><div><h2 id="input-title">Pliki wejściowe</h2><p>Przetwarzanie odbywa się w przeglądarce. Pliki ani ich nazwy nie są przesyłane ani zapisywane.</p></div><button type="button" class="action" id="example">Wypróbuj przykład</button></div>
+  <div class="rec-limits"><strong>Do 20 różnych identyfikatorów zamówień i 100 różnych SKU magazynowych na jedno sprawdzenie. Kilka pozycji zamówienia liczy się jako jedno zamówienie.</strong><p>Limity techniczne na plik: 1 MiB, 2 000 wierszy danych, 32 kolumny i 2 048 znaków w komórce.</p></div>
+  <div class="rec-files">
+    <div class="rec-file"><label for="orders">CSV zamówień</label><p id="orders-help">Wymagane: ID zamówienia, ID pozycji, SKU i dodatnia liczba całkowita sztuk. <code>commande;ligne;référence;quantité</code></p><input type="file" id="orders" accept=".csv,text/csv" aria-describedby="orders-help"><a href="../../../assets/demos/order-stock-reconciliation/exemples/commandes.csv" download>Pobierz szablon CSV ↓</a></div>
+    <div class="rec-file"><label for="stock">CSV stanów magazynowych</label><p id="stock-help">Wymagane: SKU i nieujemny całkowity stan. Data uzupełnienia jest opcjonalna. <code>référence;stock;réapprovisionnement</code></p><input type="file" id="stock" accept=".csv,text/csv" aria-describedby="stock-help"><a href="../../../assets/demos/order-stock-reconciliation/exemples/stock.csv" download>Pobierz szablon CSV ↓</a></div>
+  </div>
+  <p class="rec-note">UTF-8; separator przecinek lub średnik. Nagłówki jak w przykładzie (akcenty opcjonalne); daty RRRR-MM-DD lub DD/MM/RRRR.</p><div class="rec-controls"><button id="run" type="button" class="action" disabled>Sprawdź zamówienia</button><button id="reset" type="button" class="action secondary">Resetuj</button></div>
+  <p class="rec-note" id="status" role="status" aria-live="polite">Wybierz dwa pliki CSV lub wypróbuj przykład.</p><div id="error" role="alert" hidden></div>
+</section>
+<section id="report" class="rec-panel rec-report" aria-labelledby="report-title">
+  <div class="rec-heading"><div><h2 id="report-title" tabindex="-1">Raport uzgodnienia</h2><p>Tylko kompletne zamówienia rezerwują zapas według kolejności pierwszego wystąpienia. Każde sprawdzenie zaczyna się od plików źródłowych.</p></div><button id="export" class="action secondary" type="button" disabled>Pobierz raport CSV</button></div>
+  <div id="output"></div><p class="rec-note">Pełny CSV zachowuje oryginalny francuski schemat kolumn i statusów R1.</p>
+</section>
+<section class="rec-panel rec-cta"><div><h2>Potrzebujesz narzędzia do własnego procesu?</h2><p>Omów większe ilości danych lub dopasowany proces z DEUS Apps Studio.</p><a class="rec-link" href="https://dturovskiy.github.io/deusapps.store/cases/order-stock-reconciliation/">Zobacz realizację studia ↗</a></div><a class="action" href="https://dturovskiy.github.io/deusapps.store/contacts/#project-contact">Omów dostosowanie ↗</a></section>
+
+<footer class="catalog-foot demo-foot"><span>© 2026 DEUS Apps Studio</span><a href="../../">Wszystkie demonstracje <span aria-hidden="true">&nbsp;→</span></a></footer>
+</main>
+</body>
+</html>

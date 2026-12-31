@@ -21,9 +21,59 @@ jobs:
           p=Path('dist')
           assert not any(f.is_symlink() for f in p.rglob('*'))
           d={str(f.relative_to(p)):hashlib.sha256(f.read_bytes()).hexdigest() for f in p.rglob('*') if f.is_file()}
-          assert len(d)==32
-          assert hashlib.sha256(json.dumps(d,sort_keys=True,separators=(',',':')).encode()).hexdigest()=='629b4d8f07a39126d192909bc7e7d6cda81c46712b004a68963c789757371387'
-          print('Accepted 32-file manifest verified')
+          allowed = {
+              '.nojekyll',
+              '404.html',
+              'assets/brand/deusapps-moon.png',
+              'assets/brand/deusapps-sun.png',
+              'assets/brand/deusapps-world.png',
+              'assets/brand/favicon.svg',
+              'assets/brand/logo.svg',
+              'assets/config/de.js',
+              'assets/config/en.js',
+              'assets/config/fr.js',
+              'assets/config/pl.js',
+              'assets/config/reconciliation-de.js',
+              'assets/config/reconciliation-en.js',
+              'assets/config/reconciliation-fr.js',
+              'assets/config/reconciliation-pl.js',
+              'assets/config/reconciliation-uk.js',
+              'assets/config/uk.js',
+              'assets/css/shared.css',
+              'assets/css/tokens.css',
+              'assets/demos/ads-calculator/core.js',
+              'assets/demos/ads-calculator/demo.css',
+              'assets/demos/ads-calculator/ui.js',
+              'assets/demos/order-stock-reconciliation/demo.css',
+              'assets/demos/order-stock-reconciliation/exemples/commandes.csv',
+              'assets/demos/order-stock-reconciliation/exemples/stock.csv',
+              'assets/demos/order-stock-reconciliation/limits.js',
+              'assets/demos/order-stock-reconciliation/reconciliation.js',
+              'assets/demos/order-stock-reconciliation/ui.js',
+              'assets/js/catalog.js',
+              'assets/js/preferences-init.js',
+              'assets/js/preferences.js',
+              'assets/og/calculator-0238b9d11068456d.png',
+              'assets/og/catalog-2f8e21f291e9823a.png',
+              'de/demos/ads-calculator/index.html',
+              'de/demos/order-stock-reconciliation/index.html',
+              'de/index.html',
+              'demos/ads-calculator/index.html',
+              'demos/order-stock-reconciliation/index.html',
+              'fr/demos/ads-calculator/index.html',
+              'fr/demos/order-stock-reconciliation/index.html',
+              'fr/index.html',
+              'index.html',
+              'pl/demos/ads-calculator/index.html',
+              'pl/demos/order-stock-reconciliation/index.html',
+              'pl/index.html',
+              'uk/demos/ads-calculator/index.html',
+              'uk/demos/order-stock-reconciliation/index.html',
+              'uk/index.html',
+          }
+          assert len(d)==48 and set(d)==allowed
+          assert hashlib.sha256(json.dumps(d,sort_keys=True,separators=(',',':')).encode()).hexdigest()=='c50a32f3bc1cd54a3bca852cbaf9b1217ff3a62ac9c27b2f2d8188eb67b8152b'
+          print('Accepted 48-file manifest verified')
           PY
       - uses: actions/upload-pages-artifact@v5
         with:

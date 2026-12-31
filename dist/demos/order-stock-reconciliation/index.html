@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'; object-src 'none'">
+<title>Order and stock reconciliation · DEUS Demo</title>
+<meta name="description" content="Find out which orders can ship, which need stock and which require corrections. Try the example or use two CSV files.">
+<link rel="canonical" href="https://dturovskiy.github.io/deus-demo/demos/order-stock-reconciliation/">
+<link rel="alternate" hreflang="en" href="https://dturovskiy.github.io/deus-demo/demos/order-stock-reconciliation/">
+<link rel="alternate" hreflang="uk" href="https://dturovskiy.github.io/deus-demo/uk/demos/order-stock-reconciliation/">
+<link rel="alternate" hreflang="de" href="https://dturovskiy.github.io/deus-demo/de/demos/order-stock-reconciliation/">
+<link rel="alternate" hreflang="pl" href="https://dturovskiy.github.io/deus-demo/pl/demos/order-stock-reconciliation/">
+<link rel="alternate" hreflang="fr" href="https://dturovskiy.github.io/deus-demo/fr/demos/order-stock-reconciliation/">
+<link rel="alternate" hreflang="x-default" href="https://dturovskiy.github.io/deus-demo/demos/order-stock-reconciliation/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DEUS Demo">
+<meta property="og:title" content="Order and stock reconciliation · DEUS Demo">
+<meta property="og:description" content="Find out which orders can ship, which need stock and which require corrections. Try the example or use two CSV files.">
+<meta property="og:locale" content="en_IE">
+<meta property="og:locale:alternate" content="uk_UA">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:url" content="https://dturovskiy.github.io/deus-demo/demos/order-stock-reconciliation/">
+<meta property="og:image" content="https://dturovskiy.github.io/deus-demo/assets/og/catalog-2f8e21f291e9823a.png">
+<meta property="og:image:secure_url" content="https://dturovskiy.github.io/deus-demo/assets/og/catalog-2f8e21f291e9823a.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Order and stock reconciliation">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Order and stock reconciliation · DEUS Demo">
+<meta name="twitter:description" content="Find out which orders can ship, which need stock and which require corrections. Try the example or use two CSV files.">
+<meta name="twitter:image" content="https://dturovskiy.github.io/deus-demo/assets/og/catalog-2f8e21f291e9823a.png">
+<meta name="twitter:image:alt" content="Order and stock reconciliation">
+<link rel="icon" href="../../assets/brand/favicon.svg" type="image/svg+xml">
+<script src="../../assets/js/preferences-init.js"></script>
+<link rel="stylesheet" href="../../assets/css/tokens.css">
+<link rel="stylesheet" href="../../assets/css/shared.css">
+<link rel="stylesheet" href="../../assets/demos/order-stock-reconciliation/demo.css">
+<script defer src="../../assets/js/preferences.js"></script>
+<script defer src="../../assets/config/reconciliation-en.js"></script>
+<script defer src="../../assets/demos/order-stock-reconciliation/reconciliation.js"></script>
+<script defer src="../../assets/demos/order-stock-reconciliation/limits.js"></script>
+<script defer src="../../assets/demos/order-stock-reconciliation/ui.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="header">
+ <a class="brand" href="../../" aria-label="DEUS Demo — Demonstrations"><img src="../../assets/brand/logo.svg" alt="" width="44" height="44"><span class="brand-copy"><strong>DEUS Demo</strong><span>DEUS Apps Studio</span></span></a>
+ <div class="header-right">
+  <nav class="header-nav" aria-label="Navigation"><a href="../../">Demonstrations</a><a href="https://dturovskiy.github.io/deusapps.store/">Studio website <span aria-hidden="true">↗</span></a></nav>
+  <div class="controls">
+   <button id="theme" type="button" class="icon-control" aria-label="Use dark theme" aria-pressed="false" data-dark-label="Use dark theme" data-light-label="Use light theme"><img class="moon" src="../../assets/brand/deusapps-moon.png" alt=""><img class="sun" src="../../assets/brand/deusapps-sun.png" alt=""></button>
+   <details id="languages" class="languages"><summary class="icon-control lang" aria-label="Language — English"><img src="../../assets/brand/deusapps-world.png" alt="">EN</summary><nav class="language-list" aria-label="Language"><a href="./" hreflang="en" lang="en" aria-current="page">English<span class="current-tick" aria-hidden="true">✓</span></a><a href="../../uk/demos/order-stock-reconciliation/" hreflang="uk" lang="uk">Українська</a><a href="../../de/demos/order-stock-reconciliation/" hreflang="de" lang="de">Deutsch</a><a href="../../pl/demos/order-stock-reconciliation/" hreflang="pl" lang="pl">Polski</a><a href="../../fr/demos/order-stock-reconciliation/" hreflang="fr" lang="fr">Français</a><p>Changing language resets the example.</p></nav></details>
+  </div>
+ </div>
+</header>
+<main id="main" class="frame" tabindex="-1">
+<a class="back" href="../../">← Demonstrations</a>
+<section class="intro rec-intro"><h1>Order and stock reconciliation</h1><p class="lead">Find out which orders can ship, which need stock and which require corrections. Try the example or use two CSV files.</p></section>
+<section class="rec-panel" aria-labelledby="input-title">
+  <div class="rec-heading"><div><h2 id="input-title">Input files</h2><p>Processing stays in your browser. No files or names are uploaded or saved.</p></div><button type="button" class="action" id="example">Try the example</button></div>
+  <div class="rec-limits"><strong>Up to 20 distinct order IDs and 100 distinct stock SKUs per run. Multiple lines per order count once.</strong><p>Technical limits per file: 1 MiB, 2,000 data rows, 32 columns and 2,048 characters per cell.</p></div>
+  <div class="rec-files">
+    <div class="rec-file"><label for="orders">Orders CSV</label><p id="orders-help">Required: order ID, line ID, SKU and positive integer quantity. <code>commande;ligne;référence;quantité</code></p><input type="file" id="orders" accept=".csv,text/csv" aria-describedby="orders-help"><a href="../../assets/demos/order-stock-reconciliation/exemples/commandes.csv" download>Download CSV template ↓</a></div>
+    <div class="rec-file"><label for="stock">Stock CSV</label><p id="stock-help">Required: SKU and non-negative integer stock. Restock date is optional. <code>référence;stock;réapprovisionnement</code></p><input type="file" id="stock" accept=".csv,text/csv" aria-describedby="stock-help"><a href="../../assets/demos/order-stock-reconciliation/exemples/stock.csv" download>Download CSV template ↓</a></div>
+  </div>
+  <p class="rec-note">UTF-8; comma or semicolon separator. Headers as shown (accents optional); dates YYYY-MM-DD or DD/MM/YYYY.</p><div class="rec-controls"><button id="run" type="button" class="action" disabled>Check orders</button><button id="reset" type="button" class="action secondary">Reset</button></div>
+  <p class="rec-note" id="status" role="status" aria-live="polite">Select two CSV files or try the example.</p><div id="error" role="alert" hidden></div>
+</section>
+<section id="report" class="rec-panel rec-report" aria-labelledby="report-title">
+  <div class="rec-heading"><div><h2 id="report-title" tabindex="-1">Reconciliation report</h2><p>Only complete orders reserve stock, in first-appearance order. Every run starts from the original files.</p></div><button id="export" class="action secondary" type="button" disabled>Download CSV report</button></div>
+  <div id="output"></div><p class="rec-note">The complete CSV uses the original French R1 column and status schema.</p>
+</section>
+<section class="rec-panel rec-cta"><div><h2>Need a tool for your own workflow?</h2><p>Discuss larger volumes or a tailored process with DEUS Apps Studio.</p><a class="rec-link" href="https://dturovskiy.github.io/deusapps.store/cases/order-stock-reconciliation/">View the studio case ↗</a></div><a class="action" href="https://dturovskiy.github.io/deusapps.store/contacts/#project-contact">Discuss adaptation ↗</a></section>
+
+<footer class="catalog-foot demo-foot"><span>© 2026 DEUS Apps Studio</span><a href="../../">All demonstrations <span aria-hidden="true">&nbsp;→</span></a></footer>
+</main>
+</body>
+</html>
