@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="uk" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'; object-src 'none'">
+<title>Калькулятор реклами · DEUS Demo</title>
+<meta name="description" content="Змініть формат реклами, кількість груп і строк та розрахуйте умовну вартість. Демонстрація без надсилання даних.">
+<link rel="canonical" href="https://dturovskiy.github.io/deus-demo/uk/demos/ads-calculator/">
+<link rel="alternate" hreflang="en" href="https://dturovskiy.github.io/deus-demo/demos/ads-calculator/">
+<link rel="alternate" hreflang="uk" href="https://dturovskiy.github.io/deus-demo/uk/demos/ads-calculator/">
+<link rel="alternate" hreflang="de" href="https://dturovskiy.github.io/deus-demo/de/demos/ads-calculator/">
+<link rel="alternate" hreflang="pl" href="https://dturovskiy.github.io/deus-demo/pl/demos/ads-calculator/">
+<link rel="alternate" hreflang="fr" href="https://dturovskiy.github.io/deus-demo/fr/demos/ads-calculator/">
+<link rel="alternate" hreflang="x-default" href="https://dturovskiy.github.io/deus-demo/demos/ads-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DEUS Demo">
+<meta property="og:title" content="Калькулятор реклами · DEUS Demo">
+<meta property="og:description" content="Змініть формат реклами, кількість груп і строк та розрахуйте умовну вартість. Демонстрація без надсилання даних.">
+<meta property="og:locale" content="uk_UA">
+<meta property="og:locale:alternate" content="en_IE">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:url" content="https://dturovskiy.github.io/deus-demo/uk/demos/ads-calculator/">
+<meta property="og:image" content="https://dturovskiy.github.io/deus-demo/assets/og/calculator-0238b9d11068456d.png">
+<meta property="og:image:secure_url" content="https://dturovskiy.github.io/deus-demo/assets/og/calculator-0238b9d11068456d.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Калькулятор реклами">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Калькулятор реклами · DEUS Demo">
+<meta name="twitter:description" content="Змініть формат реклами, кількість груп і строк та розрахуйте умовну вартість. Демонстрація без надсилання даних.">
+<meta name="twitter:image" content="https://dturovskiy.github.io/deus-demo/assets/og/calculator-0238b9d11068456d.png">
+<meta name="twitter:image:alt" content="Калькулятор реклами">
+<link rel="icon" href="../../../assets/brand/favicon.svg" type="image/svg+xml">
+<script src="../../../assets/js/preferences-init.js"></script>
+<link rel="stylesheet" href="../../../assets/css/tokens.css">
+<link rel="stylesheet" href="../../../assets/css/shared.css">
+<link rel="stylesheet" href="../../../assets/demos/ads-calculator/demo.css">
+<script defer src="../../../assets/js/preferences.js"></script>
+<script defer src="../../../assets/config/uk.js"></script>
+<script defer src="../../../assets/demos/ads-calculator/core.js"></script>
+<script defer src="../../../assets/demos/ads-calculator/ui.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">До основного вмісту</a>
+<header class="header">
+ <a class="brand" href="../../" aria-label="DEUS Demo — Демонстрації"><img src="../../../assets/brand/logo.svg" alt="" width="44" height="44"><span class="brand-copy"><strong>DEUS Demo</strong><span>DEUS Apps Studio</span></span></a>
+ <div class="header-right">
+  <nav class="header-nav" aria-label="Навігація"><a href="../../">Демонстрації</a><a href="https://dturovskiy.github.io/deusapps.store/">Сайт студії <span aria-hidden="true">↗</span></a></nav>
+  <div class="controls">
+   <button id="theme" type="button" class="icon-control" aria-label="Увімкнути темну тему" aria-pressed="false" data-dark-label="Увімкнути темну тему" data-light-label="Увімкнути світлу тему"><img class="moon" src="../../../assets/brand/deusapps-moon.png" alt=""><img class="sun" src="../../../assets/brand/deusapps-sun.png" alt=""></button>
+   <details id="languages" class="languages"><summary class="icon-control lang" aria-label="Мова — Українська"><img src="../../../assets/brand/deusapps-world.png" alt="">UK</summary><nav class="language-list" aria-label="Мова"><a href="../../../demos/ads-calculator/" hreflang="en" lang="en">English</a><a href="./" hreflang="uk" lang="uk" aria-current="page">Українська<span class="current-tick" aria-hidden="true">✓</span></a><a href="../../../de/demos/ads-calculator/" hreflang="de" lang="de">Deutsch</a><a href="../../../pl/demos/ads-calculator/" hreflang="pl" lang="pl">Polski</a><a href="../../../fr/demos/ads-calculator/" hreflang="fr" lang="fr">Français</a><p>Зміна мови скидає параметри прикладу.</p></nav></details>
+  </div>
+ </div>
+</header>
+<main id="main" class="frame" tabindex="-1">
+<section class="demo-intro"><a class="back" href="../../"><span class="arrow" aria-hidden="true">←</span> Усі демонстрації</a><h1>Калькулятор реклами</h1><p class="lead">Змініть параметри й перевірте розрахунок. Ціни та кількість груп умовні.</p></section>
+<noscript><p class="no-script">Для розрахунку потрібно дозволити JavaScript.</p></noscript>
+<section class="demo-layout" aria-label="Демонстрація калькулятора">
+ <section class="panel fields" id="configuration" aria-label="Параметри прикладу">
+   <aside class="mobile-meter" aria-hidden="true"><div><span>Умовна вартість</span><strong id="meter-price">—</strong><small class="meter-period" id="meter-period"></small></div><span id="meter-total"></span></aside>
+   <fieldset><legend>Хто публікує оголошення?</legend><div class="choice-row"><label class="choice big"><input type="radio" name="role" value="self"><span><strong>Я самостійно</strong><small>Публікую свої оголошення</small></span></label><label class="choice big"><input type="radio" name="role" value="admin" checked><span><strong>Адміністратор</strong><small>Публікує замість мене</small></span></label></div></fieldset>
+   <div id="selfFields" class="branch" hidden>
+    <fieldset><legend>Де публікуватимете?</legend><div class="choice-row"><label class="choice"><input type="radio" name="selfScope" value="country" checked><span>Одна країна</span></label><label class="choice"><input type="radio" name="selfScope" value="all"><span>Усі країни</span></label></div><p class="hint">Самостійне розміщення без обмеження кількості оголошень протягом місяця.</p></fieldset>
+    <div id="selfCountryField"><label class="field-heading" for="selfCountry">Країна / регіон</label><select id="selfCountry"><option value="">Оберіть країну</option><option value="ES">Іспанія</option><option value="IT">Італія</option><option value="DE">Німеччина</option><option value="PL">Польща</option><option value="FR">Франція</option></select></div>
+   </div>
+   <div id="adminFields" class="branch">
+    <fieldset><legend>Як часто потрібна реклама?</legend><div class="choice-row"><label class="choice"><input type="radio" name="adminType" value="once"><span>Разово</span></label><label class="choice"><input type="radio" name="adminType" value="plan" checked><span>На 30 днів</span></label></div></fieldset>
+    <div id="onceFields" hidden><label class="field-heading" for="quantity">Скільки публікацій загалом?</label><input id="quantity" type="number" min="1" step="1" inputmode="numeric" placeholder="Наприклад, 20" aria-describedby="quantityHint quantityError"><p class="hint" id="quantityHint">1 публікація = 1 розміщення оголошення в одній групі.</p><p class="error" id="quantityError" hidden>Введіть ціле додатне число публікацій.</p></div>
+    <div id="planFields" class="branch">
+     <fieldset><legend>У скількох групах?</legend><div class="choice-row four" id="groupOptions"><label class="choice"><input type="radio" name="groups" value="4" checked><span>4</span></label><label class="choice"><input type="radio" name="groups" value="8"><span>8</span></label><label class="choice"><input type="radio" name="groups" value="12"><span>12</span></label><label class="choice"><input type="radio" name="groups" value="60"><span>Усі 60</span></label></div><p class="hint" id="planHint"></p></fieldset>
+     <fieldset id="frequencyField" hidden><legend>Скільки разів на день у кожній групі?</legend><div class="choice-row frequency" id="frequencyOptions"><label class="choice"><input type="radio" name="frequency" value="1" checked><span>1</span></label><label class="choice"><input type="radio" name="frequency" value="2"><span>2</span></label><label class="choice"><input type="radio" name="frequency" value="3"><span>3</span></label></div></fieldset>
+    </div>
+    <div id="targetField"><label class="field-heading" for="target">Де розміщувати рекламу?</label><select id="target"><option value="">Оберіть країну або побажання</option><option value="ES">Іспанія</option><option value="IT">Італія</option><option value="DE">Німеччина</option><option value="PL">Польща</option><option value="FR" selected>Франція</option><option value="suggest">На розсуд адміністратора</option><option value="custom">Маю інші побажання</option></select><p class="hint">Географія та кількість груп умовні. У реальному сервісі їх підтверджував би адміністратор.</p></div>
+    <div id="wishesField" hidden><label class="field-heading" for="wishes">Побажання щодо груп</label><textarea id="wishes" rows="2" maxlength="400" placeholder="Наприклад, Франція й Німеччина" autocomplete="off"></textarea></div>
+   </div>
+ </section>
+ <aside class="panel result" aria-label="Демонстраційна вартість">
+   <h2 class="result-title">Демонстраційна вартість</h2>
+   <div id="resultLive" aria-live="polite" aria-atomic="true" class="result-live">
+    <div class="result-amount"><strong class="amount" id="price">—</strong><span class="period" id="period" hidden></span></div>
+    <p class="formula" id="calculation"></p>
+    <div class="compare" id="comparison" hidden><span id="compareBase"></span><strong id="compareDelta"></strong></div>
+   </div>
+   <p class="disclaimer">Це демонстраційний приклад, а не комерційна пропозиція.</p>
+   <div class="after"><h2>Потрібен калькулятор для вашого бізнесу?</h2><a class="action" id="contact" href="https://dturovskiy.github.io/deusapps.store/contacts/#project-contact">Обговорити подібне рішення <span aria-hidden="true" class="arrow">↗</span></a><p>На контактній сторінці студії. Дані не надсилаються автоматично.</p></div>
+   <details id="requestDetails"><summary>Переглянути текст прикладу запиту</summary><div class="request-body"><label for="requestText">Готовий текст запиту</label><textarea readonly id="requestText" rows="7"></textarea><div class="request-actions"><button class="action secondary" type="button" id="copy" disabled>Скопіювати запит</button><button class="action secondary" type="button" id="selectText" disabled>Виділити текст</button></div><p id="copyStatus" role="status">Нічого не надсилається автоматично.</p></div></details>
+ </aside>
+</section>
+
+<footer class="catalog-foot demo-foot"><span>© 2026 DEUS Apps Studio</span><a href="../../">Усі демонстрації <span aria-hidden="true">&nbsp;→</span></a></footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,41 @@
+.result-live{display:grid;gap:12px}
+.choice-row.frequency{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:720px){.result-live{gap:10px}}
+
+/* Calculator-only interaction states. Keep selected fill and focus-visible outline. */
+@media (hover:hover) and (pointer:fine){
+ .choice:hover>input:not(:disabled)+span,
+ .icon-control:hover:not(:disabled),
+ select:hover:not(:disabled),input[type=number]:hover:not(:disabled),textarea:hover:not(:disabled){
+  background:var(--surface-strong);border-color:var(--primary-strong)
+ }
+ .choice:hover>input:checked:not(:disabled)+span{
+  background:var(--primary-soft);border-color:var(--primary);
+  box-shadow:inset 0 0 0 1px var(--primary-strong)
+ }
+ .action.secondary:hover:not(:disabled){
+  background:var(--surface);border-color:var(--primary-strong);color:var(--primary-strong)
+ }
+ .header-nav a:hover:not([aria-current]),.language-list a:hover:not([aria-current]),
+ #requestDetails>summary:hover{
+  background:var(--surface-strong);color:var(--primary-strong)
+ }
+ #requestDetails>summary:hover{border-radius:8px;text-decoration:underline}
+ .language-list a[aria-current]:hover{
+  background:var(--primary-soft);box-shadow:inset 0 0 0 1px var(--primary-strong)
+ }
+ .brand:hover strong,.back:hover,.demo-foot a:hover,.skip:hover{
+  color:var(--primary-strong);text-decoration:underline
+ }
+}
+/* Shared shell has legacy ungated hover rules; neutralize them on touch here. */
+@media (hover:none),(pointer:coarse),(pointer:none){
+ .header-nav a:hover:not([aria-current]){color:var(--muted)}
+ .header-nav a[aria-current]:hover{color:var(--cta-text)}
+ .action:hover:not(.secondary){background:var(--cta)}
+ .action.secondary:hover{background:var(--surface-strong);border-color:var(--control-border);color:var(--text)}
+ .language-list a:hover:not([aria-current]){background:transparent}
+ .language-list a[aria-current]:hover{background:var(--primary-soft)}
+}
+/* Disabled controls never advertise availability, even under a fine pointer. */
+.action.secondary:disabled:hover{background:var(--surface-strong);border-color:var(--control-border);color:var(--text)}

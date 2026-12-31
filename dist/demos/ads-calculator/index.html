@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'; object-src 'none'">
+<title>Advertising calculator · DEUS Demo</title>
+<meta name="description" content="Change the ad format, group count and duration to calculate an illustrative cost. No data is sent.">
+<link rel="canonical" href="https://dturovskiy.github.io/deus-demo/demos/ads-calculator/">
+<link rel="alternate" hreflang="en" href="https://dturovskiy.github.io/deus-demo/demos/ads-calculator/">
+<link rel="alternate" hreflang="uk" href="https://dturovskiy.github.io/deus-demo/uk/demos/ads-calculator/">
+<link rel="alternate" hreflang="de" href="https://dturovskiy.github.io/deus-demo/de/demos/ads-calculator/">
+<link rel="alternate" hreflang="pl" href="https://dturovskiy.github.io/deus-demo/pl/demos/ads-calculator/">
+<link rel="alternate" hreflang="fr" href="https://dturovskiy.github.io/deus-demo/fr/demos/ads-calculator/">
+<link rel="alternate" hreflang="x-default" href="https://dturovskiy.github.io/deus-demo/demos/ads-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DEUS Demo">
+<meta property="og:title" content="Advertising calculator · DEUS Demo">
+<meta property="og:description" content="Change the ad format, group count and duration to calculate an illustrative cost. No data is sent.">
+<meta property="og:locale" content="en_IE">
+<meta property="og:locale:alternate" content="uk_UA">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:url" content="https://dturovskiy.github.io/deus-demo/demos/ads-calculator/">
+<meta property="og:image" content="https://dturovskiy.github.io/deus-demo/assets/og/calculator-0238b9d11068456d.png">
+<meta property="og:image:secure_url" content="https://dturovskiy.github.io/deus-demo/assets/og/calculator-0238b9d11068456d.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Advertising calculator">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Advertising calculator · DEUS Demo">
+<meta name="twitter:description" content="Change the ad format, group count and duration to calculate an illustrative cost. No data is sent.">
+<meta name="twitter:image" content="https://dturovskiy.github.io/deus-demo/assets/og/calculator-0238b9d11068456d.png">
+<meta name="twitter:image:alt" content="Advertising calculator">
+<link rel="icon" href="../../assets/brand/favicon.svg" type="image/svg+xml">
+<script src="../../assets/js/preferences-init.js"></script>
+<link rel="stylesheet" href="../../assets/css/tokens.css">
+<link rel="stylesheet" href="../../assets/css/shared.css">
+<link rel="stylesheet" href="../../assets/demos/ads-calculator/demo.css">
+<script defer src="../../assets/js/preferences.js"></script>
+<script defer src="../../assets/config/en.js"></script>
+<script defer src="../../assets/demos/ads-calculator/core.js"></script>
+<script defer src="../../assets/demos/ads-calculator/ui.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="header">
+ <a class="brand" href="../../" aria-label="DEUS Demo — Demonstrations"><img src="../../assets/brand/logo.svg" alt="" width="44" height="44"><span class="brand-copy"><strong>DEUS Demo</strong><span>DEUS Apps Studio</span></span></a>
+ <div class="header-right">
+  <nav class="header-nav" aria-label="Navigation"><a href="../../">Demonstrations</a><a href="https://dturovskiy.github.io/deusapps.store/">Studio website <span aria-hidden="true">↗</span></a></nav>
+  <div class="controls">
+   <button id="theme" type="button" class="icon-control" aria-label="Use dark theme" aria-pressed="false" data-dark-label="Use dark theme" data-light-label="Use light theme"><img class="moon" src="../../assets/brand/deusapps-moon.png" alt=""><img class="sun" src="../../assets/brand/deusapps-sun.png" alt=""></button>
+   <details id="languages" class="languages"><summary class="icon-control lang" aria-label="Language — English"><img src="../../assets/brand/deusapps-world.png" alt="">EN</summary><nav class="language-list" aria-label="Language"><a href="./" hreflang="en" lang="en" aria-current="page">English<span class="current-tick" aria-hidden="true">✓</span></a><a href="../../uk/demos/ads-calculator/" hreflang="uk" lang="uk">Українська</a><a href="../../de/demos/ads-calculator/" hreflang="de" lang="de">Deutsch</a><a href="../../pl/demos/ads-calculator/" hreflang="pl" lang="pl">Polski</a><a href="../../fr/demos/ads-calculator/" hreflang="fr" lang="fr">Français</a><p>Changing language resets the example.</p></nav></details>
+  </div>
+ </div>
+</header>
+<main id="main" class="frame" tabindex="-1">
+<section class="demo-intro"><a class="back" href="../../"><span class="arrow" aria-hidden="true">←</span> All demonstrations</a><h1>Advertising calculator</h1><p class="lead">Change the parameters and check the calculation. Prices and group counts are fictional.</p></section>
+<noscript><p class="no-script">Enable JavaScript to calculate.</p></noscript>
+<section class="demo-layout" aria-label="Calculator demonstration">
+ <section class="panel fields" id="configuration" aria-label="Example parameters">
+   <aside class="mobile-meter" aria-hidden="true"><div><span>Illustrative cost</span><strong id="meter-price">—</strong><small class="meter-period" id="meter-period"></small></div><span id="meter-total"></span></aside>
+   <fieldset><legend>Who publishes the ads?</legend><div class="choice-row"><label class="choice big"><input type="radio" name="role" value="self"><span><strong>I publish them</strong><small>I post my own ads</small></span></label><label class="choice big"><input type="radio" name="role" value="admin" checked><span><strong>Administrator</strong><small>Posts on my behalf</small></span></label></div></fieldset>
+   <div id="selfFields" class="branch" hidden>
+    <fieldset><legend>Where will you post?</legend><div class="choice-row"><label class="choice"><input type="radio" name="selfScope" value="country" checked><span>One country</span></label><label class="choice"><input type="radio" name="selfScope" value="all"><span>All countries</span></label></div><p class="hint">Self-service posting without a limit on the number of ads for one month.</p></fieldset>
+    <div id="selfCountryField"><label class="field-heading" for="selfCountry">Country / region</label><select id="selfCountry"><option value="">Select a country</option><option value="ES">Spain</option><option value="IT">Italy</option><option value="DE">Germany</option><option value="PL">Poland</option><option value="FR">France</option></select></div>
+   </div>
+   <div id="adminFields" class="branch">
+    <fieldset><legend>How often do you need advertising?</legend><div class="choice-row"><label class="choice"><input type="radio" name="adminType" value="once"><span>One-off</span></label><label class="choice"><input type="radio" name="adminType" value="plan" checked><span>For 30 days</span></label></div></fieldset>
+    <div id="onceFields" hidden><label class="field-heading" for="quantity">How many placements in total?</label><input id="quantity" type="number" min="1" step="1" inputmode="numeric" placeholder="For example, 20" aria-describedby="quantityHint quantityError"><p class="hint" id="quantityHint">1 placement = 1 ad posted in one group.</p><p class="error" id="quantityError" hidden>Enter a positive whole number of placements.</p></div>
+    <div id="planFields" class="branch">
+     <fieldset><legend>In how many groups?</legend><div class="choice-row four" id="groupOptions"><label class="choice"><input type="radio" name="groups" value="4" checked><span>4</span></label><label class="choice"><input type="radio" name="groups" value="8"><span>8</span></label><label class="choice"><input type="radio" name="groups" value="12"><span>12</span></label><label class="choice"><input type="radio" name="groups" value="60"><span>All 60</span></label></div><p class="hint" id="planHint"></p></fieldset>
+     <fieldset id="frequencyField" hidden><legend>How many times per day in each group?</legend><div class="choice-row frequency" id="frequencyOptions"><label class="choice"><input type="radio" name="frequency" value="1" checked><span>1</span></label><label class="choice"><input type="radio" name="frequency" value="2"><span>2</span></label><label class="choice"><input type="radio" name="frequency" value="3"><span>3</span></label></div></fieldset>
+    </div>
+    <div id="targetField"><label class="field-heading" for="target">Where should the ads be posted?</label><select id="target"><option value="">Select a country or preference</option><option value="ES">Spain</option><option value="IT">Italy</option><option value="DE">Germany</option><option value="PL">Poland</option><option value="FR" selected>France</option><option value="suggest">Let the administrator suggest</option><option value="custom">I have other preferences</option></select><p class="hint">Geography and group counts are fictional. In a real service the administrator would confirm them.</p></div>
+    <div id="wishesField" hidden><label class="field-heading" for="wishes">Group preferences</label><textarea id="wishes" rows="2" maxlength="400" placeholder="For example, France and Germany" autocomplete="off"></textarea></div>
+   </div>
+ </section>
+ <aside class="panel result" aria-label="Illustrative cost">
+   <h2 class="result-title">Illustrative cost</h2>
+   <div id="resultLive" aria-live="polite" aria-atomic="true" class="result-live">
+    <div class="result-amount"><strong class="amount" id="price">—</strong><span class="period" id="period" hidden></span></div>
+    <p class="formula" id="calculation"></p>
+    <div class="compare" id="comparison" hidden><span id="compareBase"></span><strong id="compareDelta"></strong></div>
+   </div>
+   <p class="disclaimer">This is a fictional example, not a commercial offer.</p>
+   <div class="after"><h2>Need a calculator for your business?</h2><a class="action" id="contact" href="https://dturovskiy.github.io/deusapps.store/contacts/#project-contact">Discuss a similar solution <span aria-hidden="true" class="arrow">↗</span></a><p>On the studio contact page. No data is sent automatically.</p></div>
+   <details id="requestDetails"><summary>View example request text</summary><div class="request-body"><label for="requestText">Example request text</label><textarea readonly id="requestText" rows="7"></textarea><div class="request-actions"><button class="action secondary" type="button" id="copy" disabled>Copy example request</button><button class="action secondary" type="button" id="selectText" disabled>Select text</button></div><p id="copyStatus" role="status">Nothing is sent automatically.</p></div></details>
+ </aside>
+</section>
+
+<footer class="catalog-foot demo-foot"><span>© 2026 DEUS Apps Studio</span><a href="../../">All demonstrations <span aria-hidden="true">&nbsp;→</span></a></footer>
+</main>
+</body>
+</html>
